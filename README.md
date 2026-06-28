@@ -4,10 +4,10 @@
       <strong>Hi I'm Liam, a developer from Sweden</strong> 👋
       <br>
       <br>
-      Developed Elpriser Live, an iOS app to view electricity prices!<br>
+      Inactive on Github, hosting a private git source instead. See <a href="https://codeberg.org/Harbourheading">my codeberg profile</a> for future public updates.<br>
       Working in network automation and creating a game in my free time.<br>
+      Developed Elpriser Live, an iOS app to view electricity prices!<br>
       You can reach me through <a href="mailto:public.riptide549@passinbox.com">email</a>. 
-      Inactive on Github, hosting a private git source instead. See [my codeberg profile](https://codeberg.org/Harbourheading) for future public updates.
     </p>
   </div>
   <br>
