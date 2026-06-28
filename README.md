@@ -6,7 +6,8 @@
       <br>
       Developed Elpriser Live, an iOS app to view electricity prices!<br>
       Working in network automation and creating a game in my free time.<br>
-      You can reach me through <a href="mailto:public.riptide549@passinbox.com">email</a>. Inactive on Github, currently hosting my own private git source instead.
+      You can reach me through <a href="mailto:public.riptide549@passinbox.com">email</a>. 
+      Inactive on Github, hosting a private git source instead. See [my codeberg profile](https://codeberg.org/Harbourheading) for future public updates.
     </p>
   </div>
   <br>
